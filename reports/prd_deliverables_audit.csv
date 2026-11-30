@@ -1,0 +1,20 @@
+requirement,status,matching_files
+Raw dataset,FOUND,17
+Processed feature dataset,FOUND,1
+Data cleaning / ingestion scripts,FOUND,3
+Feature engineering scripts,FOUND,6
+EDA notebook,NOT FOUND,0
+Data quality report,FOUND,1
+Linear Regression model,FOUND,2
+Decision Tree model,FOUND,1
+Random Forest model,FOUND,15
+XGBoost model,FOUND,18
+SVM model,NOT FOUND,0
+Deep learning model,FOUND,1
+Model comparison reports,FOUND,7
+Model cards,NOT FOUND,0
+Confidence evaluation,FOUND,6
+Dashboard application,FOUND,1
+README,NOT FOUND,0
+Requirements file,NOT FOUND,0
+Configuration file,NOT FOUND,0

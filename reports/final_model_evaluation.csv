@@ -1,0 +1,22 @@
+task,horizon,MAE,RMSE,MAPE_percent,Accuracy,Macro_F1,ROC_AUC,PR_AUC,Precision,Recall,F1,LSTM_RMSE,Classical_XGBoost_RMSE,prd_target,prd_status
+Traffic Volume,30 min,46.9356,65.5346,12.3654,,,,,,,,,,MAPE <= 12%,NOT MET
+Traffic Volume,60 min,46.7736,66.009,12.1696,,,,,,,,,,MAPE <= 12%,NOT MET
+Traffic Volume,90 min,46.2665,65.4463,11.9723,,,,,,,,,,MAPE <= 12%,MET
+Traffic Volume,120 min,45.8586,65.567,11.514,,,,,,,,,,MAPE <= 12%,MET
+Average Speed,30 min,2.8456,3.7051,8.7911,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Average Speed,60 min,2.9374,3.8217,8.9809,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Average Speed,90 min,3.0733,3.985,9.2615,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Average Speed,120 min,2.9285,3.7899,9.1378,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Travel Time,30 min,0.5188,1.201,,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Travel Time,60 min,0.5461,1.2372,,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Travel Time,90 min,0.5798,1.3157,,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Travel Time,120 min,0.5717,1.2631,,,,,,,,,,,No numeric PRD threshold specified,REVIEW
+Congestion Classification,30 min,,,,0.8392,0.7262,,,,,,,,Macro-F1 >= 0.80,NOT MET
+Congestion Classification,60 min,,,,0.8416,0.7376,,,,,,,,Macro-F1 >= 0.80,NOT MET
+Congestion Classification,90 min,,,,0.8246,0.7148,,,,,,,,Macro-F1 >= 0.80,NOT MET
+Congestion Classification,120 min,,,,0.8362,0.7345,,,,,,,,Macro-F1 >= 0.80,NOT MET
+Accident Risk,30 min,,,,,,0.556,0.015,0.0165,0.24,0.0308,,,ROC-AUC >= 0.75,NOT MET
+Accident Risk,60 min,,,,,,0.5629,0.0173,0.016,0.2651,0.0301,,,ROC-AUC >= 0.75,NOT MET
+Accident Risk,90 min,,,,,,0.5376,0.0131,0.0146,0.2303,0.0275,,,ROC-AUC >= 0.75,NOT MET
+Accident Risk,120 min,,,,,,0.5305,0.0135,0.0123,0.2055,0.0232,,,ROC-AUC >= 0.75,NOT MET
+LSTM vs Classical Volume,Overall,,,,,,,,,,,66.248,63.0445,LSTM RMSE must be lower,NOT MET
